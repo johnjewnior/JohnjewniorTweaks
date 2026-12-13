@@ -30,6 +30,7 @@ public class JohnjewniorTweaksAddon extends MeteorAddon {
         Modules.get().add(new ExtraChest());
         Modules.get().add(new TabSort());
         Modules.get().add(new TabScroll());
+        Modules.get().add(new TotemPlayerModelModule());
         SwingModule swing = new SwingModule();
         ViewModelModule viewModel = new ViewModelModule();
         Modules.get().add(swing);

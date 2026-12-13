@@ -1,7 +1,7 @@
 import zipfile
 from pathlib import Path
 
-OUTPUT = Path('JohnjewniorTweaks-1.3.1.jar')
+OUTPUT = Path('JohnjewniorTweaks-1.3.4.jar')
 CLASSES = Path('build/classes')
 ASSETS = Path('assets')
 FABRIC_MOD_JSON = Path('fabric.mod.json')

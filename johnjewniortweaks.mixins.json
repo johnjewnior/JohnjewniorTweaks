@@ -29,7 +29,8 @@
     "ViewModelShaderMixin",
     "TooltipNbtMixin",
     "XaeroMapRoutesMixin",
-    "XaeroWaypointRoutesMixin"
+    "XaeroWaypointRoutesMixin",
+    "TotemPlayerModelMixin"
   ],
   "injectors": { "defaultRequire": 1 }
 }
